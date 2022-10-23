@@ -1,4 +1,17 @@
 # Tutorial
+## Table of Contents
+[Downloading the App](https://github.com/COS301-SE-2022/Board-Game-Companion-App/wiki/Tutorial/_edit#downloading-the-app)
+
+[Game Collections](https://github.com/COS301-SE-2022/Board-Game-Companion-App/wiki/Tutorial/_edit#game-collections)
+
+[Using a Script](https://github.com/COS301-SE-2022/Board-Game-Companion-App/wiki/Tutorial/_edit#using-a-script)
+
+[Viewing the Details of a Game Session](https://github.com/COS301-SE-2022/Board-Game-Companion-App/wiki/Tutorial/_edit#viewing-the-details-of-a-game-session)
+
+[Creating and Publishing a Script](https://github.com/COS301-SE-2022/Board-Game-Companion-App/wiki/Tutorial/_edit#creating-and-publishing-a-script)
+
+[Creating and Using a Neural Network Model](https://github.com/COS301-SE-2022/Board-Game-Companion-App/wiki/Tutorial/_edit#creating-and-using-a-neural-network-model)
+
 ## Downloading the app
 The Board Game Companion App qualifies as a progressive web app (PWA) and can be downloaded on desktop and mobile devices.
 ### Desktop
@@ -112,6 +125,13 @@ The script requires a State, at least one player, and an endgame (telling the sc
 
 ![image](https://user-images.githubusercontent.com/100769371/197408523-2402475e-0891-46ec-844a-8ed3110d56cd.png)
 
+Navigating back to the 'Scripts' page under the 'My Scripts' tab.
+We can again click on the on the kebab menu and select list view.
+We can then click on a particular script to edit its details including clicking on the rocket to publish the script.
+
+![image](https://user-images.githubusercontent.com/100769371/197416647-6ebbd1b8-6087-4ad6-a7c0-4e3ffb685751.png)
+
+
 ## Creating and Using a Neural Network Model
 
 The user can create a neural network within the application by navigating to the 'models' page and clicking on the 'train' tab.
@@ -129,8 +149,17 @@ Research may be needed to decide on which activation will work best for the prov
 ![image](https://user-images.githubusercontent.com/100769371/197409347-9fcf1fbb-c5f8-46f0-b876-64b97d726f54.png)
 
 The user can then click on the 'configure' tab.
-Here the user can select the optimization function used to 
+Here the user can select the optimization function used to train the network.
+The user also needs to provide a name for the network in order to save it.
 
 ![image](https://user-images.githubusercontent.com/100769371/197409381-f9fe97e2-2053-4505-9054-9ffd2613afb4.png)
 
+The general tab will list all trained models as well as provide feedback on training results.
+
+![image](https://user-images.githubusercontent.com/100769371/197412842-f7237bf2-c376-475b-a607-e968712bf6cc.png)
+
+Upon entering the Editor for a script, we can click on 'models' and 'update' in the toolbar in order to use to add the model to the given script.
+Further information about the models is available under the help tab.
+
+![image](https://user-images.githubusercontent.com/100769371/197415345-5f3addee-5953-4be2-bf61-3c7545a6a120.png)
 
