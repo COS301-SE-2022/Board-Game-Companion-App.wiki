@@ -11,7 +11,7 @@
     <tr>
       <td>Matome Joseph Makgopa</td>
       <td align="center"> <img src="https://user-images.githubusercontent.com/93937047/197399772-41384641-3d3f-49e3-8094-f1662f9abffc.jpeg"/></td>
-      <td align="left">I am a third year Computer science student at the university of Pretoria. I strongly believe in hard work and deligence. I apply myself in all that I do, to ensure that I get the best results out of my efforts. I believe that with hard work and determination, Nothing is impossible.<br>
+      <td align="left">I am a third year Computer science student at the university of Pretoria. I strongly believe in hard work and diligence. I apply myself in all that I do, to ensure that I get the best results out of my efforts. I believe that with hard work and determination, Nothing is impossible. I have interest in machine learning, compiler construction and chess.<br>
       <ul>
       <a href="https://github.com/Joseph-Makgopa"><li> GitHub Profile </li></a>
       <a href="https://www.linkedin.com/in/matome-makgopa-828822170"><li>LinkedIn Profile</li></a>
