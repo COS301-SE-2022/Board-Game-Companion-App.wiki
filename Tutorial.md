@@ -56,10 +56,81 @@ A board game can be removed by hovering over it (clicking on it on mobile) and c
 
 ## Using a Script
 
+The available scripts for a board game in you collection will be displayed to the user in the 'Collections' page.
+Clicking on a specific board game will display its scripts.
+
+![image](https://user-images.githubusercontent.com/100769371/197406879-44722a7c-f046-46a4-a0e2-b14e9b3db8aa.png)
+
+The scripts will also be displayed on the 'details' page for a specific board game.
+
+![image](https://user-images.githubusercontent.com/100769371/197406937-1b2f8a17-792b-49db-a881-bb7731753b5e.png)
+
+Clicking on the script will display the 'script details' page.
+You can download the script here.
+
+![image](https://user-images.githubusercontent.com/100769371/197406990-d7f88ad0-2f1a-43df-b17f-e9fd971119ac.png)
+
+On the 'scripts' page you can click on the downloads tab to view all the scripts you have downloaded.
+Clicking on the play button for a script will send you to the script executor.
+
+![image](https://user-images.githubusercontent.com/100769371/197407112-86560b8c-02ba-4d57-880f-2706a6b65e1b.png)
+
+The script executor contains the interface for interacting with the script.
+Prompts and messages will be displayed in the text area below the input bar.
+The input bar is used to send text input back to the script.
+The history tab can be used to view all the prior interactions should a user get lost
+
 ## Viewing the Details of a Game Session
+
+The 'Sessions' page shows the records of all games played using a script in the app.
+
+![image](https://user-images.githubusercontent.com/100769371/197407967-60d9b239-d851-4811-83b7-a561de2ebcaf.png)
+
+The user can on the information icon to view the full details of the game that was played.
+
+![image](https://user-images.githubusercontent.com/100769371/197408004-d5cddc3c-74a8-466b-8ede-e6db08e437e9.png)
 
 ## Creating and Publishing a Script
 
+A user must be signed in to create and publish scripts on the application.
+The user can go to the 'script' page and view the my scripts tab.
+The user can click on the kebab menu and select 'new' to create their own script.
+The user must supply an image, name, board game and description for the new script.
+They can then hover over the script and click the edit icon to enter the editor.
+
+![image](https://user-images.githubusercontent.com/100769371/197408198-9700fc66-664f-4323-83be-442afd65f7b5.png)
+
+The editor acts as the in app development environment for the script.
+Help documentation is available in the toolbar, and should be useful in helping the user create a syntactically correct script. 
+The sidebar allows the user to navigate through the components of the scripts code.
+A status bar in the bottom left provides feedback on the save status of the script and can be clicked on for error reports.
+The visual version of the DSL can be accessed by clicking view and visual.
+
+![image](https://user-images.githubusercontent.com/100769371/197408439-2e087329-1561-4530-88c7-e23f5bd21b8f.png)
+
+The script requires a State, at least one player, and an endgame (telling the script when it should end) in order to run.
+
+![image](https://user-images.githubusercontent.com/100769371/197408523-2402475e-0891-46ec-844a-8ed3110d56cd.png)
+
 ## Creating and Using a Neural Network Model
+
+The user can create a neural network within the application by navigating to the 'models' page and clicking on the 'train' tab.
+A CSV file is required where each line contains a comma separated list of inputs and expected outputs.
+The indexes of these values must be specified to the system.
+The data must then be normalised by specifying the min/max values for each input.
+After clicking analyse, the system will tell you how many valid and invalid data entries were detected.
+
+![image](https://user-images.githubusercontent.com/100769371/197409212-0a7d665a-1109-4392-8db6-49c45f1f3d78.png)
+
+The user can then click on the 'architecture' tab.
+Here the user can select the layout of the neural network.
+Research may be needed to decide on which activation will work best for the provided data set.
+
+![image](https://user-images.githubusercontent.com/100769371/197409347-9fcf1fbb-c5f8-46f0-b876-64b97d726f54.png)
+
+The user can then click on the 'configure' tab.
+Here the user can select the optimization function used to 
+
+![image](https://user-images.githubusercontent.com/100769371/197409381-f9fe97e2-2053-4505-9054-9ffd2613afb4.png)
 
 
