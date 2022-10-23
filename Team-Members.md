@@ -51,7 +51,7 @@
     <tr >
     <td>Njabulo Ntuli</td>
     <td><img align="center" src="https://user-images.githubusercontent.com/93937047/197399499-47b97b52-6107-4619-acfc-60a57e5e3f9c.PNG"/></td>
-    <td>I am a Computer Science Student at the University of Pretoria. I enjoy the data working with data. I aspire to be a Data Scientist. <br> 
+    <td>I am a Computer Science Student at the University of Pretoria. I am interested in Data Science field and Software engineering. I enjoy solving problems using code. In my spare time, I listen to music, and some times watch sitcoms.<br> 
   <a href = "https://github.com/QabaNjabulo"><li>Github Profile</li></a>
   <a href = "https://www.linkedin.com/in/njabulo-ntuli-a195b1229/"><li>LinkedIn Profile</li></a></td>
     </tr> 
