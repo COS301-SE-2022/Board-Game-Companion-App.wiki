@@ -1,0 +1,1 @@
+# Welcome to the Board-Game-Companion-App wiki!
