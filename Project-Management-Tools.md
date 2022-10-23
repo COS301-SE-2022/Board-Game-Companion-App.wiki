@@ -1,0 +1,3 @@
+- [Github Project Board](https://github.com/COS301-SE-2022/Board-Game-Companion-App/projects/1)
+- Discord
+- Google Calendar
