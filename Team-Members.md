@@ -25,7 +25,7 @@
  A result driven individual that believes that collaboration is the best form of productivity and success, as team work makes the dream work. <br/>
        <ul>
       <a href="https://github.com/NasiphiM"><li>GitHub</li></a>
-      <a href="www.linkedin.com/in/nasiphi-mjobo-420483204"><li>LinkedIn Profile</li></a>
+      <a href="https://www.linkedin.com/in/nasiphi-mjobo-420483204"><li>LinkedIn Profile</li></a>
       </ul></td>
     </tr>
     <tr>
